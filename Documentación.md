@@ -1,6 +1,6 @@
-### CONTENIDOS
+# CONTENIDOS
 
-# RESUMEN
+### RESUMEN
 
 SegurApp es una aplicacion la cual tiene como objetivo principal y fundamental brindarle mas seguridad y confianza a nuestros usuarios, y todo esto con el fin de buscar una disminución importante de la taza de robos que actualmente podemos ver que se evidencia en la ciudad de Medellín. 
 SegurApp se encuentra basada principalmente en la seguridad en las comunas 11 (Laureles), 12 (la América) y 13 (San Javier ) de la ciudad de Medellín, ya que son las zonas en las que podemos observar robos con más frecuencia. 
@@ -24,10 +24,10 @@ Debes iniciar sección para poder acceder a la aplicación para corroborar que n
 
 
 
-# Cronograma
+### Cronograma
 
 ![](https://user-images.githubusercontent.com/88780380/130810680-f0e46bf4-79be-43c8-9569-12fcca9c82c9.PNG)
 
-# Cuadro de interfaces
+### Cuadro de interfaces
 
-#![](https://user-images.githubusercontent.com/88780380/130814135-b4b63e50-8fcf-4110-803e-fd7c0e5604e6.PNG)
+![](https://user-images.githubusercontent.com/88780380/130814135-b4b63e50-8fcf-4110-803e-fd7c0e5604e6.PNG)
